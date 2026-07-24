@@ -1,0 +1,3 @@
+fastapi>=0.111
+sqlmodel>=0.0.21
+uvicorn[standard]>=0.30
